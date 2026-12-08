@@ -17,9 +17,17 @@ Download the latest release from [GitHub Releases](../../releases):
 
 - **Windows**: `sndoc-setup.exe` (installer) or `sndoc-windows-amd64.exe` (portable)
 - **Linux**: `sndoc-linux-amd64`
-- **macOS**: `sndoc-macos-amd64`
+- **macOS** (Apple Silicon): `sndoc-macos-arm64`
 
 The Windows installer adds `sndoc` to your PATH and can install the Claude skill for you.
+
+The macOS binary is not notarized, so after a download make it executable and
+clear the quarantine flag, otherwise Gatekeeper blocks it:
+
+```bash
+chmod +x sndoc-macos-arm64
+xattr -d com.apple.quarantine sndoc-macos-arm64   # "No such xattr" is fine
+```
 
 ### From source
 

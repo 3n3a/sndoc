@@ -23,7 +23,7 @@ jobs:
             artifact: sndoc-linux-amd64
           - os: macos-latest
             binary: target/release/sndoc
-            artifact: sndoc-macos-amd64
+            artifact: sndoc-macos-arm64
 
     runs-on: ${{ matrix.os }}
 
